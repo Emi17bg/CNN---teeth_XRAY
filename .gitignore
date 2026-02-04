@@ -1,0 +1,54 @@
+# ===============================
+# Python
+# ===============================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.eggs/
+
+# ===============================
+# Virtual environments
+# ===============================
+venv/
+.env/
+.venv/
+
+# ===============================
+# PyTorch / ML artifacts
+# ===============================
+artifacts/
+*.pt
+*.pth
+
+# ===============================
+# Data
+# ===============================
+data/raw/
+data/interim/
+data/external/
+
+# Mantener los splits (livianos y reproducibles)
+!data/processed/
+!data/processed/splits.csv
+
+# ===============================
+# Jupyter / IDE
+# ===============================
+.ipynb_checkpoints/
+.vscode/
+.idea/
+
+# ===============================
+# OS files
+# ===============================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ===============================
+# Logs
+# ===============================
+*.log
